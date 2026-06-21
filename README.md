@@ -54,14 +54,3 @@ A collection of decoupled RPG systems built in Unity to demonstrate modular game
 | Unity UI | All user interfaces |
 | C# Events | System communication |
 
----
-
-## Getting Started
-
-1. Clone the repository
-2. Open the project in Unity (2021.3 or newer)
-3. Import any system prefab or script into your scene
-4. Systems function independently — use what you need
-
-```bash
-git clone https://github.com/yourusername/topdown-rpg-systems.git
