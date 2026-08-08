@@ -7,6 +7,9 @@ A collection of decoupled RPG systems built in Unity to demonstrate modular game
 
 ---
 
+<img width="1920" height="1080" alt="Screenshot (81)" src="https://github.com/user-attachments/assets/39f8eb58-ad35-4b75-9c9c-df86befec0cd" />
+
+
 ## Systems Included
 
 ### 🧑 NPC System
